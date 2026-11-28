@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Photo Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="gallery-page">
+      <header class="page-header">
+        <h1>Photo Gallery</h1>
+        <p class="intro">Choose an image to see it up close.</p>
+      </header>
+      
+      <section class="image-grid" aria-label="Gallery images">
+        <button class="image-card" type="button" data-image="ALANWAKEII.jpg" data-title="Alan Wake II">
+          <img src="ALANWAKEII.jpg" alt="Alan Wake II" />
+          <span>Alan Wake II</span>
+        </button>
+        <button class="image-card" type="button" data-image="BALDERSGATE3.png" data-title="Baldur’s Gate 3">
+          <img src="BALDERSGATE3.png" alt="Baldur’s Gate 3" />
+          <span>Baldur’s Gate 3</span>
+        </button>
+        <button class="image-card" type="button" data-image="BLACKMYTHWUKONG.png" data-title="Black Myth: Wukong">
+          <img src="BLACKMYTHWUKONG.png" alt="Black Myth: Wukong" />
+          <span>Black Myth: Wukong</span>
+        </button>
+      </section>
+
+      <section class="preview-panel" aria-label="Selected image preview" aria-live="polite">
+        <div class="preview-placeholder" id="preview-placeholder">
+          <span class="placeholder-icon" aria-hidden="true">＋</span>
+          <p>Hover/click the images above</p>
+        </div>
+        <img class="preview-image" id="preview-image" alt="" hidden />
+        <p class="preview-caption" id="preview-caption" hidden></p>
+      </section>
+    </main>
+  </body>
+</html>
